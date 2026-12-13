@@ -1,0 +1,3 @@
+:HL["/overthinking-calculator/_next/static/css/65c7b63cfe7236f6.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"Irw_RCpvwsKQfYopIgkQ7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
