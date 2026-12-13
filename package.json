@@ -1,0 +1,37 @@
+{
+  "name": "overthinking-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack && node scripts/cache.mjs",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "preview": "serve out",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/space-mono": "^5.3.1",
+    "canvas-confetti": "^1.9.4",
+    "framer-motion": "^15.0.2",
+    "lucide-react": "^1.91.0",
+    "mathjs": "^15.3.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.2",
+    "serve": "^14.2.8",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
